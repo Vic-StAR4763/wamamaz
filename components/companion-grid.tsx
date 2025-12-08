@@ -484,7 +484,7 @@ const connectionCompanions = [
     bio: "Elegant and graceful companion with green-mindedness, perfect for nature-inspired experiences.",
     availability: "Weekends & Evenings",
     fee: "From KES 5,100/session",
-    image: "/images/7d6d270f754f3920e225fc031a499784.jpg",
+    image: "/images/1f717993124a092cb64506e2af6f76ac.jpg",
     rating: 4.9,
     reviews: 44,
   },
